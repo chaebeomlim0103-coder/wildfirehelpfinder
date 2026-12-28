@@ -4,4 +4,5 @@
 
 - `index.html`: 원본 (내용과 디자인은 여기서 고칩니다)
 - `docs/`: 공개되는 파일 (직접 고치지 않습니다)
+- `gh-pages` 브랜치: 실제로 공개되는 사본. `docs/`를 고친 뒤 `git subtree split --prefix=docs -b gh-pages`로 갱신해 올립니다.
 - 다시 만들기: `node build.js https://wildfirehelpfinder.com` (Playwright 필요)
