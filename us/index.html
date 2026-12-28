@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wildfire Help Finder | Support for survivors, firefighters and families</title>
+<meta name="description" content="Describe your situation and find shelter, disaster aid, counseling, injury benefits and legal help for wildfire survivors, firefighters and their families in the US.">
+<meta property="og:title" content="Wildfire Help Finder | Support for survivors, firefighters and families"><meta property="og:description" content="Describe your situation and find shelter, disaster aid, counseling, injury benefits and legal help for wildfire survivors, firefighters and their families in the US."><meta property="og:type" content="website">
+<link rel="canonical" href="https://wildfirehelpfinder.com/us/"><link rel="alternate" hreflang="ko" href="https://wildfirehelpfinder.com/"><link rel="alternate" hreflang="en-US" href="https://wildfirehelpfinder.com/us/">
+
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12171f);--ink:light-dark(#1e2124,#eef1f5);--soft:light-dark(#464c53,#b8c0ca);--line:light-dark(#cdd1d5,#3c4653);--panel:light-dark(#fff,#1b222d);--band:light-dark(#ecf2fe,#172238);--blue:light-dark(#0b50d0,#8db4ff);--btn:#0b50d0;--navy:#052b57;--head:light-dark(#052b57,#eef1f5);--red:light-dark(#bd2c0f,#ff9c85)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+.w{max-width:1200px;margin:auto;padding-inline:20px}
+a{color:var(--blue)}
+button,textarea{font:inherit}
+button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid #256ef4;outline-offset:2px}
+#top{background:light-dark(#f4f5f6,#1b222d);font-size:14px;color:var(--soft)}
+#top .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 16px}
+#top p{margin:0;padding-block:6px}
+.lang{display:flex}
+.lang a{display:flex;align-items:center;min-height:44px;padding:0 12px;color:var(--soft);text-decoration:none}
+.lang a[aria-current=true]{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:5px}
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 40px;padding-top:12px}
+header b{font-size:26px;color:var(--head);letter-spacing:-.01em}
+.gnb{display:flex;gap:clamp(18px,4vw,44px)}
+.gnb a{display:flex;align-items:center;min-height:56px;color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;border-bottom:4px solid transparent}
+.gnb a:hover,.gnb a:first-child{border-color:var(--btn)}
+#sos{background:#bd2c0f;color:#fff;font-weight:700}
+#sos .w{padding-block:9px}
+#find{background:var(--band);padding-block:44px}
+h1{font-size:clamp(30px,4.2vw,42px);line-height:1.25;margin:0 0 6px;color:var(--head);text-wrap:balance}
+#tP{margin:0 0 24px;font-size:18px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
+label{font-weight:700;font-size:19px;display:block;margin-bottom:8px}
+textarea{width:100%;min-height:120px;padding:12px 14px;border:1px solid light-dark(#58616a,#8a94a0);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical;display:block}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.go{background:var(--btn);color:#fff;border:0;border-radius:8px;padding:0 28px;font-weight:700;min-height:52px}
+.go:hover,.site:hover{background:#083891}
+.ghost,.chip{background:var(--panel);border:1px solid light-dark(#8a949e,#5d6977);color:var(--ink);border-radius:8px;padding:0 16px}
+#clr{min-height:52px}
+.chip[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff;font-weight:700}
+small{font-size:15px;color:var(--soft)}
+form small{display:block;margin-top:12px}
+.ex{font-size:15px;text-align:start;padding:8px 14px;line-height:1.4}
+aside{background:var(--navy);color:#fff;border-radius:12px;padding:22px 24px}
+aside h2{font-size:21px;color:#fff;margin:0 0 6px}
+aside li{border-top:1px solid #ffffff40;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:62px;line-height:1.35}
+aside li:first-child{border:0}
+aside a{color:#fff;font-weight:700;font-size:24px;white-space:nowrap;text-decoration:none}aside a:hover{text-decoration:underline}
+section{padding-block:48px}
+h2{font-size:clamp(25px,3vw,32px);line-height:1.3;margin:0 0 6px;color:var(--head)}
+h3{font-size:19px;line-height:1.4;margin:0}
+#res{outline:0}
+.pick{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+#crisis+.pick{border-top:2px solid var(--head)}
+.pick .row{margin:0}
+.crisis{border:2px solid var(--red);border-radius:12px;padding:18px 22px;margin:18px 0}
+.crisis a{color:var(--red);font-weight:700;font-size:24px}.crisis p{margin:4px 0}
+.note{background:var(--band);border-radius:8px;padding:16px 20px;margin-top:20px}.note p{margin:0}
+ul{list-style:none;padding:0;margin:0}
+.rows{border-top:2px solid var(--head);margin-top:20px}
+.rows li{display:grid;grid-template-columns:260px minmax(0,1fr) 170px 140px;gap:6px 24px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line)}
+.rows p{margin:0}
+.rows small{display:block;color:var(--blue);font-weight:700}
+.tel{font-weight:700;font-size:19px;color:var(--ink);white-space:nowrap}
+.site{display:flex;align-items:center;justify-content:center;min-height:44px;background:var(--btn);color:#fff;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px;padding:4px 12px;grid-column:4}
+#list .site{background:var(--panel);color:var(--blue);border:1px solid var(--blue)}
+#all{padding-top:8px}
+footer{background:light-dark(#f4f5f6,#1b222d);border-top:1px solid var(--line);padding-block:30px;font-size:16px}footer p{margin:0 0 6px}footer b{font-size:20px;color:var(--head);display:block;margin-bottom:8px}
+@media(max-width:940px){.main{grid-template-columns:minmax(0,1fr)}.rows li{grid-template-columns:minmax(0,1fr) auto}.rows li>*{grid-column:1/-1}.rows .tel{grid-column:1}.rows .site{grid-column:2}.rows div+p+.site{grid-column:1/-1;justify-self:start}}
+@media(max-width:640px){.pick{grid-template-columns:minmax(0,1fr)}#find{padding-block:28px}form{padding:18px}.go{flex:1}.gnb a{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<div id="top"><div class="w"><p id="tNot">An independent guide. Not a government website.</p><nav class="lang" aria-label="Country / 국가"><a href="../" id="nkr" aria-current="false">한국</a><a href="./" id="nus" lang="en" aria-current="true">United States</a></nav></div></div>
+<header><div class="w"><b id="tName">Wildfire Help Finder</b><nav class="gnb"><a href="#find" id="tG1">Find help</a><a href="#all" id="tG2">All services</a><a href="#guide" id="tG3">About</a></nav></div></header>
+<div id="sos"><div class="w" id="tSos">In danger or hurt right now? Do not use this page. Call 911.</div></div>
+<main>
+<div id="find"><div class="w"><h1 id="tH">Tell us what happened and find who can help</h1><p id="tP">For firefighters, their families, and anyone affected by wildfire in the United States.</p>
+<div class="main"><form id="f"><label for="q" id="tL">What are you dealing with?</label><textarea id="q" maxlength="2000" autocomplete="off" placeholder="Example: Our house burned down. We have nowhere to stay and I can’t sleep."></textarea>
+<div class="row"><button class="go" id="tGo">Find help</button><button type="button" class="ghost" id="clr">Clear</button></div>
+<small id="tPriv">What you type is not saved or sent anywhere. You do not need to include names or addresses.</small>
+<div class="row" id="ex"><button type="button" class="ghost ex" id="ex-0">Our house burned down and we have nowhere to stay.</button><button type="button" class="ghost ex" id="ex-1">I’m a firefighter and I can’t sleep after a call.</button><button type="button" class="ghost ex" id="ex-2">My husband is a firefighter and was hurt on duty.</button></div></form>
+<aside><h2 id="tHot">Key phone lines</h2><ul id="hot"><li><span>Emergency</span><a href="tel:911">911</a></li><li><span>Suicide and crisis</span><a href="tel:988">988</a></li><li><span>Disaster distress</span><a href="tel:1-800-985-5990">1-800-985-5990</a></li><li><span>FEMA</span><a href="tel:1-800-621-3362">1-800-621-3362</a></li></ul></aside></div></div></div>
+<section id="res" hidden="" tabindex="-1" aria-live="polite"><div class="w"><h2 id="tR">These places can help</h2><p id="msg"></p><div id="crisis"></div>
+<div class="pick"><strong id="tWho">Who are you?</strong><div class="row" id="who"></div></div><div class="pick"><strong id="tNeed">What do you need help with?</strong><div class="row" id="need"></div></div>
+<div id="note"></div><ul id="hits" class="rows"></ul></div></section>
+<section id="all"><div class="w"><h2 id="tAll">All help services</h2><p id="tAllP">If it is hard to put into words, choose from this list.</p><ul id="list" class="rows"><li><div><h3>Disaster Distress Helpline</h3></div><p>Free, confidential counseling by call or text, 24 hours a day, in many languages. Open to survivors, families and first responders.</p><a class="tel" href="tel:1-800-985-5990">1-800-985-5990</a><a class="site" href="https://www.samhsa.gov/find-help/helplines/disaster-distress-helpline" target="_blank" rel="noopener" aria-label="Disaster Distress Helpline Open website">Open website</a></li><li><div><h3>FEMA disaster assistance</h3></div><p>Apply for federal help after a declared disaster. Check whether your county is covered and when applications close.</p><a class="tel" href="tel:1-800-621-3362">1-800-621-3362</a><a class="site" href="https://www.disasterassistance.gov" target="_blank" rel="noopener" aria-label="FEMA disaster assistance Open website">Open website</a></li><li><div><h3>American Red Cross</h3></div><p>Find an open shelter and get help with immediate needs.</p><a class="tel" href="tel:1-800-733-2767">1-800-733-2767</a><a class="site" href="https://www.redcross.org/shelter" target="_blank" rel="noopener" aria-label="American Red Cross Open website">Open website</a></li><li><div><h3>SBA disaster loans</h3></div><p>Low-interest loans for homeowners, renters and businesses in declared areas. You do not need to own a business.</p><a class="tel" href="tel:1-800-659-2955">1-800-659-2955</a><a class="site" href="https://www.sba.gov/disaster/" target="_blank" rel="noopener" aria-label="SBA disaster loans Open website">Open website</a></li><li><div><h3>United Policyholders</h3></div><p>Free guidance on wildfire insurance claims and rebuilding, with pages for specific fires.</p><a class="site" href="https://uphelp.org" target="_blank" rel="noopener" aria-label="United Policyholders Open website">Open website</a></li><li><div><h3>Disaster legal services</h3></div><p>Free legal help for low-income survivors of declared disasters. Hotline numbers differ by disaster, so look for yours here.</p><a class="site" href="https://www.disasterlegalaid.org" target="_blank" rel="noopener" aria-label="Disaster legal services Open website">Open website</a></li><li><div><h3>Safe Call Now</h3></div><p>Confidential 24-hour crisis referral line for public safety workers and their families.</p><a class="tel" href="tel:206-459-3020">206-459-3020</a><a class="site" href="https://www.safecallnow.org" target="_blank" rel="noopener" aria-label="Safe Call Now Open website">Open website</a></li><li><div><h3>Fire/EMS Helpline</h3></div><p>Help with addiction and related concerns for firefighters, EMS providers and their families.</p><a class="tel" href="tel:1-888-731-3473">1-888-731-3473</a><a class="site" href="https://www.nvfc.org" target="_blank" rel="noopener" aria-label="Fire/EMS Helpline Open website">Open website</a></li><li><div><h3>IAFF Center of Excellence</h3></div><p>Behavioral health and addiction treatment for IAFF union members.</p><a class="tel" href="tel:855-900-8437">855-900-8437</a><a class="site" href="https://www.iaffrecoverycenter.com" target="_blank" rel="noopener" aria-label="IAFF Center of Excellence Open website">Open website</a></li><li><div><h3>Wildland Firefighter Foundation</h3></div><p>Financial and personal support for injured wildland firefighters and families of the fallen.</p><a class="tel" href="tel:208-336-2996">208-336-2996</a><a class="site" href="https://wffoundation.org" target="_blank" rel="noopener" aria-label="Wildland Firefighter Foundation Open website">Open website</a></li><li><div><h3>National Fallen Firefighters Foundation</h3></div><p>Support and benefits guidance for families of firefighters who died in the line of duty.</p><a class="site" href="https://www.firehero.org/resources/family-resources/benefits/" target="_blank" rel="noopener" aria-label="National Fallen Firefighters Foundation Open website">Open website</a></li><li><div><h3>Public Safety Officers’ Benefits</h3></div><p>Federal death, disability and education benefits for line-of-duty deaths and severe injuries.</p><a class="tel" href="tel:1-888-744-6513">1-888-744-6513</a><a class="site" href="https://www.psob.gov" target="_blank" rel="noopener" aria-label="Public Safety Officers’ Benefits Open website">Open website</a></li><li><div><h3>Federal firefighter injury claims</h3></div><p>Workers’ compensation for federal firefighters. State, local and private crews file through their employer or state.</p><a class="site" href="https://www.dol.gov/agencies/owcp/FECA/FederalFirefighterclaims" target="_blank" rel="noopener" aria-label="Federal firefighter injury claims Open website">Open website</a></li></ul></div></section>
+</main>
+<footer id="guide"><div class="w"><b id="tG4">About this page</b><p id="tF1">This page points you to help. It is not run by the government or by any organization listed. Each organization decides who qualifies.</p><p id="tF2">Compiled in December 2026. Rules and deadlines change, so check with the organization before you apply.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+const D={
+kr:{lang:'ko',hot:[['화재·구조·구급','119'],['자살예방상담','109'],['재난심리상담','1670-9512'],['보건복지상담','129']],t:{tSos:'지금 위험하거나 다쳤다면 이 페이지를 쓰지 말고 바로 119에 전화하세요.',tName:'산불 도움길',tNot:'정부 기관이 운영하는 사이트가 아닌 민간 안내 페이지입니다.',tG1:'도움 찾기',tG2:'전체 기관',tG3:'이용 안내',tG4:'이용 안내',tHot:'주요 상담전화',tH:'상황을 적어 주시면 도움받을 곳을 찾아드립니다',tP:'소방관, 소방관 가족, 산불 피해를 입은 분을 위한 안내입니다.',tL:'어떤 일을 겪고 계신가요?',tGo:'도움받을 곳 찾기',clr:'지우기',tPriv:'적으신 내용은 저장하거나 어디로도 보내지 않습니다. 이름이나 주소는 쓰지 않으셔도 됩니다.',tR:'도움받을 수 있는 기관',tWho:'어떤 분이신가요?',tNeed:'어떤 도움이 필요하신가요?',tAll:'전체 도움 기관',tAllP:'글로 적기 어려우시면 여기서 바로 고르셔도 됩니다.',tF1:'이 페이지는 도움 기관을 안내할 뿐, 정부나 아래 기관이 운영하는 사이트가 아닙니다. 지원 여부는 각 기관이 정합니다.',tF2:'2026년 12월에 정리한 정보입니다. 지원 조건과 기한은 바뀔 수 있으니 신청 전에 기관에서 확인하세요.'},
+ph:'예: 산불로 집이 다 탔어요. 지낼 곳이 없고 밤에 잠을 못 자요.',site:'사이트 열기',ok:'적어 주신 내용을 아래와 같이 이해했습니다. 다르면 눌러서 고쳐 주세요.',none:'내용만으로는 정확히 알기 어려워 먼저 연락해 볼 만한 곳을 안내합니다. 아래에서 해당하는 항목을 누르면 더 정확해집니다.',
+who:{ff:'소방관',fam:'소방관 가족',sur:'산불 피해자'},need:{mind:'마음·심리',home:'집·생활',money:'돈·지원금',med:'부상·치료',legal:'법률·보험',loss:'가족을 잃음'},
+ex:['산불로 집이 다 탔어요. 지낼 곳이 없어요.','소방관인데 출동 후 잠을 못 자요.','소방관 남편이 근무 중에 다쳤어요.'],
+fire:/소방|진화대/,fam:/남편|아내|배우자|아버지|아빠|어머니|엄마|아들|딸|동생|유가족|유족|가족/,sur:/이재민|피해|집이|집을|전소|대피|과수원|농사|비닐하우스/,wild:/산불|불이|불에|화재/,
+kw:{mind:/잠을|못 ?자|불면|악몽|불안|우울|트라우마|무서|두려|힘들|괴로|죄책감|상담|스트레스|번아웃|지쳤|술|마음|공황|눈물|외로/,home:/집|주거|지낼 곳|대피|이재민|임시|옷|음식|먹을|구호|생필품|전소/,money:/돈|생활비|지원금|보상|생계|대출|빚|장학금|학비|경제|비용|농사|과수원|가게/,med:/다쳤|다친|다쳐|부상|화상을|화상 |치료|병원|수술|공상|요양|재활|아파|의료비|암/,legal:/법률|변호사|소송|보험|합의|계약|분쟁|거절/,loss:/순직|돌아가|사망|숨졌|숨진|유가족|유족|잃었어|떠나보/},
+bad:/죽고 ?싶|죽을래|자살|극단적|살기 ?싫|살고 ?싶지|사라지고 ?싶|자해|목숨을 끊/,
+crisis:['혼자 견디지 않으셔도 됩니다. 지금 바로 이야기할 사람이 있어요.','자살예방상담전화','109','24시간 언제든 통화할 수 있습니다. 당장 위험하면 119에 전화하세요.'],
+note:['2027-01-28','2025년 3월 경북·경남·울산 산불로 다치거나 병을 얻으셨다면, 의료비 지원 신청 기한이 2027년 1월 28일까지입니다. 주소지 시·군·구청에 신청하세요.','https://eiec.kdi.re.kr/policy/materialView.do?num=291613','지원 내용 보기'],
+def:[0,2,3],
+r:[
+['재난심리회복지원센터','산불을 겪은 분이면 누구나 무료로 심리상담을 받을 수 있습니다. 전화하면 가까운 지역 센터로 연결됩니다.','1670-9512','https://www.redcross.or.kr/recovery/main.do','ff fam sur','mind loss'],
+['국가트라우마센터','재난을 겪은 뒤의 트라우마에 대한 정보와 지원을 안내합니다.','','https://www.nct.go.kr','ff fam sur','mind loss'],
+['국민재난안전포털','재난지원금 신청과 이재민 지원을 안내하는 정부 사이트입니다. 읍·면·동 주민센터에도 피해를 알리세요.','','https://www.safekorea.go.kr','sur','home money'],
+['보건복지상담센터 · 복지로','생계, 의료, 심리상담 같은 복지 지원을 물어보고 신청할 수 있습니다.','129','https://www.bokjiro.go.kr','ff fam sur','money home med'],
+['희망브리지 전국재해구호협회','이재민에게 구호물품과 임시주거 등을 지원해 온 구호단체입니다.','','https://hopebridge.or.kr','sur','home'],
+['대한법률구조공단','보상, 계약, 소송 등 법률문제를 무료로 상담합니다. 소득에 따라 소송도 도와줍니다.','132','https://www.klac.or.kr','ff fam sur','legal'],
+['공무원연금공단 재해보상','근무 중 다치거나 병을 얻은 소방관의 공무상 요양을 신청하는 곳입니다. 요양을 시작한 날부터 3년 안에 청구해야 합니다.','','https://www.geps.or.kr/bizInformation_accidentCompensation_healthCare_careApproval','ff fam','med money loss'],
+['국가보훈부','공상·순직 소방관의 국가유공자 등록을 안내합니다. 신청은 주소지 관할 보훈청에서 합니다.','','https://www.mpva.go.kr','ff fam','loss med money'],
+['대한소방공제회','순직 소방관 유가족의 생계비, 자녀 장학금, 힐링 프로그램을 지원합니다.','','https://www.focu.or.kr','ff fam','loss money'],
+['소방청','소방관을 위한 ‘찾아가는 상담실’을 운영합니다. 이용 방법은 소속 소방서나 시·도 소방본부에 물어보세요.','','https://www.nfa.go.kr','ff','mind'],
+['정신건강 위기상담전화','마음이 급하게 힘들 때 상담하고, 가까운 정신건강복지센터를 안내받을 수 있습니다.','1577-0199','https://www.129.go.kr/109','ff fam sur','mind']]},
+us:{lang:'en',hot:[['Emergency','911'],['Suicide and crisis','988'],['Disaster distress','1-800-985-5990'],['FEMA','1-800-621-3362']],t:{tSos:'In danger or hurt right now? Do not use this page. Call 911.',tName:'Wildfire Help Finder',tNot:'An independent guide. Not a government website.',tG1:'Find help',tG2:'All services',tG3:'About',tG4:'About this page',tHot:'Key phone lines',tH:'Tell us what happened and find who can help',tP:'For firefighters, their families, and anyone affected by wildfire in the United States.',tL:'What are you dealing with?',tGo:'Find help',clr:'Clear',tPriv:'What you type is not saved or sent anywhere. You do not need to include names or addresses.',tR:'These places can help',tWho:'Who are you?',tNeed:'What do you need help with?',tAll:'All help services',tAllP:'If it is hard to put into words, choose from this list.',tF1:'This page points you to help. It is not run by the government or by any organization listed. Each organization decides who qualifies.',tF2:'Compiled in December 2026. Rules and deadlines change, so check with the organization before you apply.'},
+ph:'Example: Our house burned down. We have nowhere to stay and I can’t sleep.',site:'Open website',ok:'Here is how we read your message. If something is wrong, tap to change it.',none:'We could not tell exactly what you need, so here are good places to start. Tap what fits below for a closer match.',
+who:{ff:'Firefighter',fam:'Firefighter’s family',sur:'Wildfire survivor'},need:{mind:'Emotional support',home:'Shelter and housing',money:'Money and aid',med:'Injury or illness',legal:'Legal and insurance',loss:'Losing a loved one'},
+ex:['Our house burned down and we have nowhere to stay.','I’m a firefighter and I can’t sleep after a call.','My husband is a firefighter and was hurt on duty.'],
+fire:/fire ?fighter|hotshot|smokejumper|fire (crew|service|department)|first responder|\bEMT\b|paramedic/i,fam:/\b(husband|wife|spouse|partner|father|dad|mother|mom|son|daughter|brother|sister|family|widow(er)?|fianc[eé]e?)\b/i,sur:/evacuat|(house|home|apartment|property|farm|ranch).{0,30}(burn|gone|lost|destroy|damag)|(burn|lost|destroy|damag)\w*.{0,30}(house|home|apartment|property|farm|ranch)|survivor|nowhere to/i,wild:/\b(wild)?fires?\b|smoke|burn/i,
+kw:{mind:/sleep|nightmare|anxi|depress|trauma|ptsd|scared|afraid|stress|burn(ed|t)? ?out|counsel|therap|panic|alone|lonely|guilt|drink|alcohol|addict|overwhelm|struggl|grie[fv]/i,home:/house|\bhome|shelter|nowhere|evacuat|apartment|\brent|cloth|food|housing/i,money:/money|\bbills?\b|afford|financ|\bloan|\baid\b|income|\brent|benefits?|\bpay|scholarship|tuition|\bjob\b|business/i,med:/\bhurt\b|injur|\bburns\b|hospital|surgery|medical|cancer|\bsick|illness|treatment|disab|workers.? comp/i,legal:/legal|lawyer|attorney|lawsuit|\bsue|insur|claim|denied|contract|landlord/i,loss:/\bdied\b|killed|death|\bfallen\b|passed away|line of duty|widow|funeral|lost my (husband|wife|son|daughter|father|dad|mother|mom|brother|sister|partner)/i},
+bad:/suicid|kill myself|end (my life|it all)|want to die|don.?t want to (live|be here)|self.?harm|hurt myself|better off dead/i,
+crisis:['You do not have to get through this alone. Someone can talk with you right now.','988 Suicide & Crisis Lifeline','988','Call or text, 24 hours a day. If you are in immediate danger, call 911.'],
+note:['2026-12-31','Eaton Fire: Consumer Watchdog reports that claims to Edison’s voluntary compensation program close December 31, 2026. Accepting an offer means signing a full release, so talk to a lawyer first.','https://www.prnewswire.com/news-releases/consumer-watchdog-alert-despite-new-bulletin-la-wildfire-survivors-should-not-wait-to-protect-their-right-to-sue-their-insurers-302962460.html','Read the notice'],
+def:[0,1,2],
+r:[
+['Disaster Distress Helpline','Free, confidential counseling by call or text, 24 hours a day, in many languages. Open to survivors, families and first responders.','1-800-985-5990','https://www.samhsa.gov/find-help/helplines/disaster-distress-helpline','ff fam sur','mind loss'],
+['FEMA disaster assistance','Apply for federal help after a declared disaster. Check whether your county is covered and when applications close.','1-800-621-3362','https://www.disasterassistance.gov','sur','home money'],
+['American Red Cross','Find an open shelter and get help with immediate needs.','1-800-733-2767','https://www.redcross.org/shelter','sur','home'],
+['SBA disaster loans','Low-interest loans for homeowners, renters and businesses in declared areas. You do not need to own a business.','1-800-659-2955','https://www.sba.gov/disaster/','sur','money home'],
+['United Policyholders','Free guidance on wildfire insurance claims and rebuilding, with pages for specific fires.','','https://uphelp.org','sur','legal home'],
+['Disaster legal services','Free legal help for low-income survivors of declared disasters. Hotline numbers differ by disaster, so look for yours here.','','https://www.disasterlegalaid.org','sur','legal'],
+['Safe Call Now','Confidential 24-hour crisis referral line for public safety workers and their families.','206-459-3020','https://www.safecallnow.org','ff fam','mind'],
+['Fire/EMS Helpline','Help with addiction and related concerns for firefighters, EMS providers and their families.','1-888-731-3473','https://www.nvfc.org','ff fam','mind'],
+['IAFF Center of Excellence','Behavioral health and addiction treatment for IAFF union members.','855-900-8437','https://www.iaffrecoverycenter.com','ff','mind'],
+['Wildland Firefighter Foundation','Financial and personal support for injured wildland firefighters and families of the fallen.','208-336-2996','https://wffoundation.org','ff fam','med money loss'],
+['National Fallen Firefighters Foundation','Support and benefits guidance for families of firefighters who died in the line of duty.','','https://www.firehero.org/resources/family-resources/benefits/','fam','loss money'],
+['Public Safety Officers’ Benefits','Federal death, disability and education benefits for line-of-duty deaths and severe injuries.','1-888-744-6513','https://www.psob.gov','ff fam','loss med money'],
+['Federal firefighter injury claims','Workers’ compensation for federal firefighters. State, local and private crews file through their employer or state.','','https://www.dol.gov/agencies/owcp/FECA/FederalFirefighterclaims','ff fam','med money']]}};
+let c='us',shown=false,auto={who:[],need:[]},man={who:{},need:{}};
+const on=(g,k)=>man[g][k]??auto[g].includes(k);
+const tel=n=>n?`<a class="tel" href="tel:${n}">${n}</a>`:'';
+const line=(r,m,d)=>`<li><div>${m.length?`<small>${m.map(k=>d.need[k]).join(' · ')}</small>`:''}<h3>${r[0]}</h3></div><p>${r[1]}</p>${tel(r[2])}<a class="site" href="${r[3]}" target="_blank" rel="noopener" aria-label="${r[0]} ${d.site}">${d.site}</a></li>`;
+function detect(s){const d=D[c],f=d.fire.test(s),m=d.fam.test(s),w=[];
+ if(f)w.push(m?'fam':'ff');
+ if(d.sur.test(s)&&(!f||/집|house|home|이재민|evacuat/i.test(s))||(!f&&d.wild.test(s)))w.push('sur');
+ auto={who:w,need:Object.keys(d.kw).filter(k=>d.kw[k].test(s)||(k==="mind"&&d.bad.test(s)))}}
+function results(){const d=D[c],W=Object.keys(d.who).filter(k=>on('who',k)),N=Object.keys(d.need).filter(k=>on('need',k));
+ const hit=d.r.map((r,i)=>{const w=r[4].split(' '),n=r[5].split(' '),m=N.filter(k=>n.includes(k));
+  const fit=!W.length||W.some(k=>w.includes(k));return{r,i,m,s:fit?(N.length?m.length*3:1)+(m.length&&n[0]===m[0]?1:0)+(W.length&&w.length<3?1.5:0):0,ok:fit&&(!N.length||m.length)}}).filter(x=>x.ok).sort((a,b)=>b.s-a.s||a.i-b.i);
+ // every chosen need gets its best match before the list is cut
+ const top=[];N.forEach(k=>{const x=hit.find(h=>h.m.includes(k)&&!top.includes(h));if(x)top.push(x)});
+ hit.forEach(x=>{if(top.length<6&&!top.includes(x))top.push(x)});top.sort((a,b)=>b.s-a.s||a.i-b.i);
+ const any=W.length||N.length,list=any&&top.length?top:d.def.map(i=>({r:d.r[i],m:[]}));
+ $('msg').textContent=any&&top.length?d.ok:d.none;
+ for(const g of['who','need'])$(g).innerHTML=Object.entries(d[g]).map(([k,v])=>`<button type="button" class="chip" id="${g}-${k}" aria-pressed="${on(g,k)}">${v}</button>`).join('');
+ $('crisis').innerHTML=d.bad.test($('q').value)?`<div class="crisis"><p>${d.crisis[0]}</p><a href="tel:${d.crisis[2]}">${d.crisis[1]} ${d.crisis[1].startsWith(d.crisis[2])?'':d.crisis[2]}</a><p>${d.crisis[3]}</p></div>`:'';
+ const n=new Date,day=[n.getFullYear(),n.getMonth()+1,n.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
+ $('note').innerHTML=W.includes('sur')&&day<=d.note[0]?`<div class="note"><p>${d.note[1]} <a href="${d.note[2]}" target="_blank" rel="noopener">${d.note[3]}</a></p></div>`:'';
+ $('hits').innerHTML=list.map(({r,m})=>line(r,m,d)).join('');
+ $('res').hidden=false;shown=true}
+function draw(){const d=D[c];document.documentElement.lang=d.lang;
+ for(const k in d.t)$(k).textContent=d.t[k];
+ $('q').placeholder=d.ph;for(const k of['kr','us'])$('n'+k).setAttribute('aria-current',k===c);
+ $('ex').innerHTML=d.ex.map((x,i)=>`<button type="button" class="ghost ex" id="ex-${i}">${x}</button>`).join('');
+ $('list').innerHTML=d.r.map(r=>line(r,[],d)).join('');$('hot').innerHTML=d.hot.map(h=>`<li><span>${h[0]}</span>${tel(h[1]).replace('class="tel" ','')}</li>`).join('');
+ if(shown){detect($('q').value);results()}}
+function run(){man={who:{},need:{}};detect($('q').value);results();save();$('res').focus({preventScroll:true});$('res').scrollIntoView()}
+function save(){window.claude?.hot?.snapshot(()=>({c,q:$('q').value,shown,man}))}
+$('f').addEventListener('submit',e=>{e.preventDefault();if($('q').value.trim())run();else $('q').focus()});
+$('ex').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('q').value=b.textContent;run()}});
+$('clr').addEventListener('click',()=>{$('q').value='';shown=false;man={who:{},need:{}};$('res').hidden=true;save();$('q').focus()});
+$('q').addEventListener('input',save);
+for(const g of['who','need'])$(g).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.id.split('-')[1];man[g][k]=!on(g,k);results();save();$(b.id).focus()});
+const route=()=>{const h=location.hash.slice(1);if(h in D&&h!==c){c=h;draw();save()}};
+
+
+const start=s=>{if(s?.c in D){c=s.c;$('q').value=s.q||'';shown=!!s.shown;man=s.man||man}draw()};
+draw();window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script>
+</body></html>
